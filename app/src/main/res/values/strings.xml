@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bank Musr</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="bank_icon_description">Bank Icon</string>
+</resources>
